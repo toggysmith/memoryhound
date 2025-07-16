@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer utilities {
+    .no-scrollbar::-webkit-scrollbar {
+        display: none; /* Chrome */
+    }
+
+    .no-scrollbar {
+        -ms-overflow-style: none; /* Microsoft Edge */
+        scrollbar-width: none; /* Firefox */
+    }
+}

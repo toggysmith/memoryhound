@@ -1,0 +1,20 @@
+#ifndef FILTER_H
+#define FILTER_H
+
+#include "nlohmann/json.hpp"
+
+class Filter {
+  public:
+    ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+    virtual ~Filter() = default;
+
+    ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+    /**
+     * Apply the current filter to some arbitrary data.
+     *
+     * @param data The data to apply this filter to.
+     */
+    virtual void apply(nlohmann::json& data) const = 0;
+};
+
+#endif // FILTER_H

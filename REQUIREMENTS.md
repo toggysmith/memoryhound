@@ -8,6 +8,8 @@ Job story:
 **I want to** [Motivation/Action],
 **So I can** [Expected Outcome/Value].
 
+---
+
 ## Requirement 1
 
 ### Job story

@@ -5,7 +5,9 @@
 Job story:
 
 **When I** [Situation/Trigger],
+
 **I want to** [Motivation/Action],
+
 **So I can** [Expected Outcome/Value].
 
 ---
@@ -15,7 +17,9 @@ Job story:
 ### Job story
 
 **When I** am debugging a suspected memory leak or optimising performance in an executable,
+
 **I want to** generate a machine readable log of every `malloc()` and `free()` call made by the process,
+
 **So I can** isolate exactly which allocations are bloating the memory footprint.
 
 ### Acceptance criteria

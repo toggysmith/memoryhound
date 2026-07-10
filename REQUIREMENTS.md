@@ -12,13 +12,13 @@ Job story:
 
 ## Requirement 1
 
-### Job story
+### Job story
 
 **When I** am debugging a suspected memory leak or optimising performance in an executable,
 **I want to** generate a machine readable log of every `malloc()` and `free()` call made by the process,
 **So I can** isolate exactly which allocations are bloating the memory footprint.
 
-### Acceptance criteria
+### Acceptance criteria
 
 - **Data capture:** For each allocation, the tool should capture the requested number of bytes and returned pointer. For each deallocation, the tool should capture the provided pointer. All calls throughout the entire lifetime of the process should be captured.
 - **Output format:** The output should be recorded to an `mhound.csv` file.

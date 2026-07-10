@@ -1,9 +1,0 @@
-#ifndef IO__FILELOGGING_H
-#define IO__FILELOGGING_H
-
-namespace IO::FileLogging {
-    ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-    void record(char const* format, ...);
-}
-
-#endif // IO__FILELOGGING_H
